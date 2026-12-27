@@ -6,14 +6,13 @@ Want to see what's in it first? Look at the **[features](FEATURES.md)**.
 
 ## Install it
 
-The game runs on your own computer, in your browser.
+Method 1: 
 
-1. Install [Node.js](https://nodejs.org/), version 20 or newer.
-2. On this repository's main page, click **Code**, then **Download ZIP**, and unzip it.
-3. Open a terminal in the unzipped folder, the one with `package.json` in it.
-    - **Windows:** open the folder, type `cmd` in the address bar, and press Enter.
-    - **Mac:** right click the folder and choose **New Terminal at Folder**.
-4. Run these one at a time:
+You need [Node.js](https://nodejs.org/) 20 or newer.
+
+1. Click **Code**, then **Download ZIP**, and unzip it.
+2. Open a terminal in the unzipped folder.
+3. Run these one at a time:
 
 ```
 npm install
@@ -21,9 +20,19 @@ npm run build
 npm start
 ```
 
-5. Open <http://localhost:3000>.
+4. Open <http://localhost:3000>.
 
 Keep the terminal open while you play. Next time, you only need `npm start`.
+
+Stuck? The [how-to page](HOW-TO-USE.md) has more detailed steps and fixes for common problems.
+
+Method 2: 
+
+1. Download this: https://github.com/boimenred/CFB-GM/blob/main/College%20Football%20GM%20source.zip
+2. Go to cloudflare, create an account
+3. Drag the .zip file into the box on the "account home" page and press deploy when that all loads
+4. Give it a minute or two and open your site and you should be good to go
+5. For real players, choose New League > Customize > Enter league file URL, and paste: https://raw.githubusercontent.com/boimenred/FBGM/main/CFBGM_real_rosters_2026_with_pictures.json
 
 > **Please don't host it or share a built copy.** The [license](LICENSE.md) lets you share the source code, but each person has to build a private copy for themselves.
 
