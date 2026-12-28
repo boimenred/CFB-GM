@@ -28,7 +28,7 @@ Stuck? The [how-to page](HOW-TO-USE.md) has more detailed steps and fixes for co
 
 Method 2: 
 
-1. Download this: https://github.com/boimenred/CFB-GM/blob/main/College%20Football%20GM%20source.zip
+1. Download this: https://github.com/boimenred/CFB-GM/blob/main/College%20Football%20GM%20(Cloudflare).zip
 2. Go to cloudflare, create an account
 3. Drag the .zip file into the box on the "account home" page and press deploy when that all loads
 4. Give it a minute or two and open your site and you should be good to go
